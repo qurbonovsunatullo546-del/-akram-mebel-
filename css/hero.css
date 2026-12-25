@@ -1,0 +1,13 @@
+#hero{height:520vh;position:relative}
+#st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#14110f}
+#cv{position:absolute;inset:0;width:100%;height:100%}
+.cap{position:absolute;left:0;right:0;margin:auto;text-align:center;opacity:0;pointer-events:none;padding:0 20px}
+.cap.big{top:clamp(80px,11vh,120px);font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(24px,3.6vw,46px);line-height:1.04;letter-spacing:-.01em;text-wrap:balance;text-shadow:0 2px 24px #000}
+#hint{bottom:18px;font-size:19px;color:#e8c391}
+#hint i{display:block;width:2px;height:38px;margin:12px auto 0;background:linear-gradient(var(--a),#0000);animation:dr 1.6s infinite;transform-origin:top}
+@keyframes dr{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+#pick{position:absolute;left:0;right:0;bottom:max(22px,3.4vh);display:flex;flex-wrap:wrap;gap:14px 24px;justify-content:center;align-items:center;opacity:0;padding:0 16px}
+#pick:not(.on){pointer-events:none;visibility:hidden}
+#fn{font-weight:700;min-width:8.5em}
+@media(max-aspect-ratio:1/1){.cap.big{top:17vh}#hint{bottom:9vh}#pick{bottom:9vh}}
+@media(max-width:560px){#fn{width:100%;text-align:center}#pick .btn{width:100%}}

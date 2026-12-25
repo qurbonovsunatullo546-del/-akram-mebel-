@@ -1,0 +1,2 @@
+footer{margin-top:clamp(50px,7vw,90px);background:#1b1714;color:#f4e9dad0;padding:26px 0 110px;font-size:16px}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}

@@ -1,0 +1,2 @@
+.sw{display:flex;gap:10px}.sw button{width:46px;height:46px;border-radius:50%;border:0;background:var(--c);box-shadow:inset 0 5px 10px #fff3,inset 0 -8px 12px #0006,0 0 0 2px #fff4;transition:.25s}
+.sw button[aria-pressed=true]{box-shadow:inset 0 5px 10px #fff3,inset 0 -8px 12px #0006,0 0 0 3px #000,0 0 0 6px var(--a);transform:scale(1.06)}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Акрам Мебель</title>
+<meta name="claude:search" content="Макет сайта мебельного салона «Акрам Мебель» в Душанбе. При прокрутке оранжевый логотип на чёрном фоне превращается в объёмный золотой диван, дальше идут смена ткани, каталог с ценами, конструктор дивана по ширине и контакты салона. Лендинг, интернет-витрина мебели, концепт.">
+<meta name="description" content="Диваны, столы, спальни, кухни и офисная мебель в Душанбе. Доставка по городу бесплатно.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Montserrat:wght@600;700;800&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/swatches.css">
+<link rel="stylesheet" href="css/catalog.css">
+<link rel="stylesheet" href="css/dialog.css">
+<link rel="stylesheet" href="css/custom-size.css">
+<link rel="stylesheet" href="css/salon.css">
+<link rel="stylesheet" href="css/contacts.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/effects.css">
+</head><body>
+<div id="bar"></div><div id="glow"></div>
+<header id="hd"><div class="w">
+<a class="brand" href="#hero" aria-label="Акрам Мебель"><img src="assets/logo/full.webp" alt="Акрам Мебель"></a>
+<nav><a href="#cat" data-t="nav1">Каталог</a><a href="#size" data-t="nav2">Под заказ</a><a href="#salon" data-t="nav3">Салон</a></nav>
+<a class="tel" href="tel:+992918340005">+992 918 34 00 05</a><button id="lang" aria-label="Забон / язык">TJ</button></div></header>
+
+<section id="hero"><div id="st">
+<canvas id="cv" role="img" aria-label="Анимированный логотип «Акрам Мебель», затем сборка дивана"></canvas>
+<p class="cap" id="hint"><span data-t="hint">Листайте: соберём ваш диван</span><i></i></p>
+<p class="cap big" data-a=".19" data-b=".37" data-t="c1">Сначала крепкий каркас</p>
+<p class="cap big" data-a=".41" data-b=".59" data-t="c2">Потом мягкость, подушка за подушкой</p>
+<p class="cap big" style="top:auto;bottom:7vh" data-a=".63" data-b=".82" data-t="c3">Размер и ткань выбираете вы</p>
+<h1 class="cap big" data-a=".87" data-b="2" data-t="h1">Мебель «Акрам» в Душанбе. Выберите ткань</h1>
+<div id="pick"><div class="sw" id="sw"></div><span id="fn"></span><a class="btn" id="wf" target="_blank" rel="noopener" data-t="wf">Спросить цену в WhatsApp</a></div>
+</div></section>
+
+<div class="ribbon" aria-hidden="true"><div id="rib"></div></div>
+
+<section id="cat"><div class="w"><div class="top"><h2 data-t="h2">Мебель, которую можно увидеть вживую</h2><p data-t="p2">Фото из салона «Акрам Мебель». Нажмите на товар, чтобы заказать его или узнать цену в WhatsApp.</p></div>
+<div id="chips"></div><div id="grid"></div>
+<small data-t="sm">Товары, фото и цены взяты из Instagram @akram.mebel.official. Перед запуском сайта цены нужно обновить.</small></div></section>
+<dialog id="dlg" aria-labelledby="dn"><button id="x" aria-label="Закрыть">×</button><div class="in"><img id="di" alt=""><div class="tx"><h3 id="dn"></h3><div class="pr" id="dp"></div><p id="dd"></p><div id="calc"><div id="months"><button>3</button><button>4</button><button>6</button></div><b id="cm6"></b><span id="cm6t"></span></div><a class="btn" id="dw" target="_blank" rel="noopener"></a><a id="dg" target="_blank" rel="noopener" data-t="post">Смотреть видео в Instagram</a></div></div></dialog>
+
+<section id="size"><div class="w"><div class="hd"><h2 data-t="h3">Растяните диван под свою стену</h2><p data-t="p3">Мебель делают на заказ: своя фабрика, любые размер, дизайн и ткань. Двигайте ползунок, размер уйдёт мастеру в WhatsApp.</p></div>
+<svg id="sv" viewBox="0 0 1200 400" role="img" aria-label="Диван меняет ширину"></svg>
+<div class="ct"><div id="cm"><span id="cmv">270</span><small data-t="cm">см</small></div>
+<label for="rg"><span id="seat"></span><input type="range" id="rg" min="150" max="400" step="5" value="270"></label>
+<a class="btn" id="ws" target="_blank" rel="noopener" data-t="ws">Отправить размер мастеру</a></div>
+<div class="sw" id="sw2"></div></div></section>
+
+<section id="steps"><div class="w"><h2 class="rv0" data-t="st">От идеи до вашей гостиной</h2><ol>
+<li><h3 data-t="s1">Выбираете модель</h3><p data-t="s1p">В каталоге, в салоне или по своему фото.</p></li>
+<li><h3 data-t="s2">Подбираете размер и ткань</h3><p data-t="s2p">Любые размер, дизайн и цвет под ваш интерьер.</p></li>
+<li><h3 data-t="s3">Мы изготавливаем</h3><p data-t="s3p">Своя фабрика, 1 000 м² производства.</p></li>
+<li><h3 data-t="s4">Привозим домой</h3><p data-t="s4p">По Душанбе бесплатно. Гарантия до 10 лет.</p></li></ol></div></section>
+
+<section id="salon"><div class="hall"><img src="assets/photos/hall.webp" alt="Зал салона «Акрам Мебель»" loading="lazy"><div class="w"><h2 class="up" data-t="h4">Зал, в котором можно сесть на каждый диван</h2></div></div>
+<div class="w num">
+<div><b><span style="display:inline" data-n="1000">1 000</span> м²</b><span data-t="n1">производственных площадей</span></div>
+<div><b data-n="20" data-s="+">20+</b><span data-t="n2">лет на рынке мебели</span></div>
+<div><b data-n="200" data-s="+">200+</b><span data-t="n3">фабрик мира, с которых привозят мебель</span></div>
+<div><b>82,6 тыс.</b><span data-t="n4">подписчиков в Instagram</span></div></div>
+<div class="mq"><p class="w" data-t="cl">Среди клиентов салона</p><div class="r" id="mq"></div></div></section>
+
+<section id="go"><div class="w g"><div class="f"><img src="assets/photos/facade.webp" alt="Вход в салон «Акрам»" loading="lazy"></div><div>
+<h2 data-t="h5">Приезжайте посидеть, полежать, потрогать</h2>
+<div id="open"></div>
+<dl><dt data-t="d1">Адрес</dt><dd data-t="v1">Душанбе, ул. Собира Абдуллоева, 33 (33 мкр), рядом с «Газпромнефть» и рынком «Фаровон»</dd>
+<dt data-t="d2">Часы</dt><dd data-t="v2">каждый день, 8:30–19:00</dd>
+<dt data-t="d3">Доставка</dt><dd data-t="v3">по Душанбе бесплатно, в другие города по договорённости</dd>
+<dt data-t="d4">Рассрочка</dt><dd data-t="v4">до 6 месяцев без процентов</dd>
+<dt data-t="d5">Гарантия</dt><dd data-t="v5">до 10 лет</dd></dl>
+<div class="bs"><a class="btn d" id="wg" target="_blank" rel="noopener" data-t="wg">Написать в WhatsApp</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=38.54597,68.7449" target="_blank" rel="noopener" data-t="map">Открыть на карте</a></div></div></div>
+<footer><div class="w"><span data-t="ft">Макет сайта: Сунатулло Курбонов. Это предложение, а не официальный сайт «Акрам Мебель».</span><span>+992 918 34 00 05 · @akram.mebel.official</span></div></footer></section>
+
+<div id="tray" role="status"><div><b id="trayN"></b><small id="trayS"></small></div><a class="btn" id="trayW" target="_blank" rel="noopener"></a></div>
+
+<script src="js/data/logo.js"></script>
+<script src="js/data/texts.js"></script>
+<script src="js/data/fabrics.js"></script>
+<script src="js/data/catalog.js"></script>
+<script src="js/core.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/fabrics.js"></script>
+<script src="js/custom-size.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/salon.js"></script>
+<script src="js/main.js"></script>
+</body></html>
